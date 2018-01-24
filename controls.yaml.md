@@ -37,7 +37,7 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
 <dd>see [[columns.yaml]]
 
 <dt>type
-<dd>Determine the type of filter.
+<dd>string | date | multiple | checkbox | menu | no_op. Determine the type of filter. Default is string.  See examples above
 
 <dt>filter
 <dd>An SQL WHERE CLAUSE entry that used {value} as a place order for user input.
