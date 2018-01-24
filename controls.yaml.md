@@ -84,7 +84,7 @@ Multiple allows entry of multiple comma separated values.  Eq.: "0320MR,0320WR,0
 
 See above for more examples.
 
-<td>menu
+<dt>menu
 <dd>List menu options when _type_ directive = 'menu'.  See above for examples.  Default is value is 0.
 
 <dt>filter
