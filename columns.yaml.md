@@ -154,5 +154,6 @@ It will be disabled when not in 'group_by' mode
 It is best to list columns that have 'aggregate_func' at the end so the columns with 'group_by' will appear on the left.
 
 ## See, Also
+
 * [[Documentation]]
 
