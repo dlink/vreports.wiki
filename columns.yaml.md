@@ -1,15 +1,15 @@
 The columns.yaml configuration file determines what columns can are displayed by default, can be displayed, how they are displayed, and if they can be used in summaries (GROUP BY).
 
-Simple Example:
+**Simple Example:**
 
 ```
 - name   : first_name
   select : c.first_name
 ```
 
-The table alias 'c' is defined in [[table_joins.yaml]]
+The table alias 'c' is defined in [[table_joins.yaml]].  The column header name will be 'First Name'
 
-Advanced Examples:
+**Advanced Examples:**
 
 ```
 - name    : has_giftwrapping
@@ -30,6 +30,10 @@ Advanced Examples:
              bc.name), '  ', ' ')
   aliases : ba,br,bc
 ```
+
+In these examples the 'aliases' directive is needed, because it is not the first term in the 'select' directive, and can not be determined by VReports.  Other wise VReports will Error out with this message:
+
+```Unable to determine table alias from sql_code: '... specify an 'alias' value. Alias not Alphanumeric"```
 
 ATTRIBUTES DEFINED:
 
