@@ -50,3 +50,7 @@ To escape a dollar sign ($) use two: ($$)
 Below are links to more information about each configuration file
 
 ## [[main.yaml]]
+## [[table_joins.yaml]]
+## [[columns.yaml]]
+## [[controls.yaml]]
+
