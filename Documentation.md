@@ -31,6 +31,21 @@ myapp
         |-- table_joins.yaml
 ```
 
+### Environment variables
+
+VReports uses [vlib](http://github.com/dlink/vlib) Config Module, which allows the inclusion of bash-like environment variables, that are prefixed with a dollar sign ($)
+
+Examples
+
+```
+   - name   : shopify_id
+     select : p.sid
+     type   : integer
+     link   : $BASEURL/%s
+     default: true
+```
+
+
 ### main.yaml
 
 Example main.yaml file for a database of books.
