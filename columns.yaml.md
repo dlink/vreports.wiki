@@ -53,9 +53,12 @@ The _default_ directive means the columns should be displayed when first run.
 <dd>Identifier for Humans. Defaults to _name_ with '_' changed to spaces and first letters capitolized.  eq.: first_name --> First Name
 
 <dt>select
-<dd>SQL claused used to select a value. (REQUIRED) It must use SQL table name aliases which are either
-a) the base_table_alias defined in main.yaml, or
-b) defined in table_joins.yaml
+<dd>Any SQL select clause to retrieve one value. (REQUIRED) It must use SQL table name aliases which are either the base table alias defined in [[main.yaml]], or defined in [[table_joins.yaml]]
+
+eq.: 
+b.title<br/>
+date(convert_tz(o.created, 'UTC', 'US/Eastern'))<br/>
+case when b.publish_date < subdate(now() - interval 40 year) then 'In Public Domain' else ''
 
 <dt>aliases
 <dd>Comma separated list of table name aliases needed in
