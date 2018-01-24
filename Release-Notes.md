@@ -2,7 +2,9 @@ v2.00.02 - 1/24/2018
 
 - Fixed Row Count in Report Description, when Joins bring in one-to-many tables.
 
-v2.00.01 - 
+v2.00.01 - 12/26/2017
+
+- Refactored css and js to be more consolidated
 
 v2.00.00 - 12/24/2017
 
