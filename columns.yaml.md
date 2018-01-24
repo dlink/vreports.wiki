@@ -50,7 +50,7 @@ The _default_ directive means the columns should be displayed when first run.
 <dd>Identifier for the code (REQUIRED)
 
 <dt>display
-<dd>Identifier for Humans. Defaults to 'name' with '_' removed and first leter caps.
+<dd>Identifier for Humans. Defaults to _name_ with '_' changed to spaces and first letters capitolized.  eq.: first_name --> First Name
 
 <dt>select
 <dd>SQL claused used to select a value. (REQUIRED) It must use SQL table name aliases which are either
