@@ -87,7 +87,8 @@ Eq. - name   : name
 <dt>mode
 <dd>aggregate  - Used to disable column from non-aggregate mode
 
-<dt>aggregate_func: count|sum. SQL aggregate function
+<dt>aggregate_func
+<dd>count|sum. SQL aggregate function
  Used to define aggregatable fact columns in 'group_by' mode
  The aggregate_func is applied to the 'select'
  Defaults to Blank -- Which is disabled it.
