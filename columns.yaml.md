@@ -82,7 +82,7 @@ Eq. - name   : name
 ```
 
 <dt>group_by
-<dd>true|false.  Determine if can summerized by this value.  Default is false
+<dd>true|false.  The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default is false.
 
 <dt>mode
 <dd>aggregate  - Used to disable column from non-aggregate mode
