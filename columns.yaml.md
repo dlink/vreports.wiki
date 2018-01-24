@@ -1,3 +1,5 @@
+## Overview
+
 The columns.yaml configuration file determines what columns can are displayed by default, can be displayed, how they are displayed, and if they can be used in summaries (GROUP BY).
 
 **Simple Example:**
@@ -31,11 +33,17 @@ The table alias 'c' is defined in [[table_joins.yaml]].  The column header name 
   aliases : ba,br,bc
 ```
 
-In these examples the 'aliases' directive is needed, because it is not the first term in the 'select' directive, and can not be determined by VReports.  Other wise VReports will Error out with this message:
+In these examples the _aliases_ directive is needed, because it is not the first term in the _select_ directive, and can not be determined by VReports.  Other wise VReports will Error out with this message:
 
-```Unable to determine table alias from sql_code: '... specify an 'alias' value. Alias not Alphanumeric"```
+    Unable to determine table alias from sql_code: '... specify an 'alias' value. Alias not Alphanumeric"
 
-ATTRIBUTES DEFINED:
+The _type_ directive determines how the data will be displayed. Acceptable values are (date, time, datetime, integer, number, money, percent, string).  Default is string.  See blow.
+
+The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default = No.
+
+The _default_ directive means the columns should be displayed when first run. 
+
+## Directives Defined
 
    name   :  Identifier for the code (REQUIRED)
 
