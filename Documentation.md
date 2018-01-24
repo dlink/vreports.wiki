@@ -67,3 +67,25 @@ database:
    passwd: $BOOKS_DB_PASS
 ```
 
+<dl>
+<dt>report_title:
+<dd>Display title of your report
+
+<dt>base_table:
+<dd>The first database table mentioned in the FROM clause
+
+<dt>base_table_alias:
+<dd>The alias used to reference the base table.  ie.  if you want the book title in columns.yaml you specify b.title
+
+<dt>debug_cgi
+<dd>Display all cgi parameter at the top of the report
+
+<dt>debug_sql
+<dd>Display SQL generated at the top of the report
+</dl>
+
+<dt>display_num_rows
+<dd>Number of rows to display in report.  Paging is used to see more rows
+
+<dt>sort_id
+<dd>This becomes the default SQL ORDER BY clause.  book_id:asc becomes ORDER BY book_id asc
