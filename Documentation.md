@@ -7,7 +7,31 @@ Reports configured using the following four YAML configuration files
 * columns.yaml, and
 * controls.yaml
 
-## main.yaml
+## YAML Config files
+
+The four config files need to be in the same subdirectory.   If you have multiple reports, say Customers, and Orders, you would place them in subdirectories as follows
+
+```
+myapp
+|-- vreports
+    |-- customers
+        |-- columns.yaml
+        |-- controls.yaml
+        |-- main.yaml
+        |-- table_joins.yaml
+    |-- orders
+        |-- columns.yaml
+        |-- controls.yaml
+        |-- main.yaml
+        |-- table_joins.yaml
+    |-- products
+        |-- columns.yaml
+        |-- controls.yaml
+        |-- main.yaml
+        |-- table_joins.yaml
+```
+
+### main.yaml
 
 Example main.yaml file for a database of books.
 ```
