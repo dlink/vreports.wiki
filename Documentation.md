@@ -45,6 +45,7 @@ Examples
      default: true
 ```
 
+To escape a dollar sign ($) use two: ($$)
 
 ### main.yaml
 
