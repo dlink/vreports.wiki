@@ -6,3 +6,24 @@ Reports configured using the following four YAML configuration files
 * table_joins.yaml
 * columns.yaml, and
 * controls.yaml
+
+## main.yaml
+
+Example main.yaml file for a database of books.
+```
+report_title    : Books Report
+base_table      : books
+base_table_alias: b
+debug_cgi       : false
+debug_sql       : false
+display_num_rows: 100
+sort_by         : book_id:asc
+
+database:
+   engine: mysql
+   host  : 108.100.11.18
+   db    : books
+   user  : books
+   passwd: $BOOKS_DB_PASS
+```
+
