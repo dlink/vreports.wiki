@@ -82,7 +82,7 @@ Eq. - name   : name
 ```
 
 <dt>group_by
-<dd>true|false.  The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default is false.
+<dd>true | false.  The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default is false.
 
 <dt>mode
 <dd>aggregate  - Used to disable column from non-aggregate mode.  See Special case below, for 'Count', the only use case.  Default is null.
@@ -121,21 +121,17 @@ Will produce the following link:
 ```
 <a href='adoptions.py?professor_id?40013'>Yes</a>
 ```
-	      It also automatically selecting the report_key column
-	      into the report.
+It also automatically selecting the report_key column into the report.
 
 <dt>type
 <dd>date | time | datetime | integer | number | money | percent | string.
  Used for display formating.  Defaults to 'string'
 
 <dt>minor
-<dd>true|false.  Indicate a minor data point, possibly for
-	      developer use only.  minor fields are displayed to the user
-	      in a lighter color in the Column chooser.  Defaults to false
+<dd>true | false.  Indicate a minor data point, possibly for developer use only.  Minor fields are displayed to the user in a lighter color in the Column chooser.  Defaults to false
 
 <dt>default
-<dd>true|false.  Wheither column is dispayed initially
- Defaults to false
+<dd>true | false.  Whether column is displayed initially. Defaults to false
 
 </dl>
 
