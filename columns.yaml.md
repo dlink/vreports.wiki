@@ -135,21 +135,24 @@ It also automatically selecting the report_key column into the report.
 
 </dl>
 
- Special Cases
+## Special Cases
 
 
-   You should have a 'count' column with default='true' to be used
-   in 'group_by' mode.  With 'mode: aggregate',
-   It will be disabled when not in 'group_by' mode
+You should have a 'count' column with default='true' to be used
+in 'group_by' mode.  With 'mode: aggregate',
+It will be disabled when not in 'group_by' mode
 
-      - name   : count
-	select : '*'
-	aliases: o
-	mode   : aggregate
-	aggregate_func: count
-	type   : integer
-	default: true
+```
+- name   : count
+  select : '*'
+  aliases: o
+  mode   : aggregate
+  aggregate_func: count
+  type   : integer
+  default: true
 
-   It is best to list columns that have 'aggregate_func' at the end
-   `  so the columns with 'group_by' will appear on the left.
+It is best to list columns that have 'aggregate_func' at the end so the columns with 'group_by' will appear on the left.
+
+## See, Also
+* [[Documentation]]
 
