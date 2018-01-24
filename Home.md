@@ -1,4 +1,4 @@
 Welcome to the vreports wiki!
 
-* [[Documenation]]
+* [[Documentation]]
 * [[Release Notes]]
