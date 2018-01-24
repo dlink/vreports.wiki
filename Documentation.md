@@ -47,6 +47,8 @@ Examples
 
 To escape a dollar sign ($) use two: ($$)
 
+[[main.yaml]]
+
 ### main.yaml
 
 Example main.yaml file for a database of books.
