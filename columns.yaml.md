@@ -85,24 +85,22 @@ Eq. - name   : name
 <dd>true|false.  The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default is false.
 
 <dt>mode
-<dd>aggregate  - Used to disable column from non-aggregate mode
+<dd>aggregate  - Used to disable column from non-aggregate mode.  See Special case below, for 'Count', the only use case.  Default is null.
 
 <dt>aggregate_func
-<dd>count|sum. SQL aggregate function
+<dd>count | sum | avg. SQL aggregate function
  Used to define aggregatable fact columns in 'group_by' mode
- The aggregate_func is applied to the 'select'
+ The aggregate_func is applied to the 'select' directives value.
  Defaults to Blank -- Which is disabled it.
 
 <dt>link
-<dd>An href to create a hyper link to
-
+<dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
 ```
 Eq. - name   : b_book_name
      display: Bookserver Book Name
      select : e.book_key
      group_by: true
-     link   : http://bookreports.flatworldknowledge.com\
-	      /bookdetails.py?book=%s
+     link   : http://bookreports.mysite.com/bookdetails.py?book=%s
 ```
 
 <dt>report_link, and report_key
@@ -127,7 +125,7 @@ Will produce the following link:
 	      into the report.
 
 <dt>type
-<dd>date|time|datetime|integer|number|money|percent|string.
+<dd>date | time | datetime | integer | number | money | percent | string.
  Used for display formating.  Defaults to 'string'
 
 <dt>minor
