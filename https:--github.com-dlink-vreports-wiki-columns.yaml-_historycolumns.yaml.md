@@ -62,9 +62,7 @@ Eq.: b.title
 ```
 
 <dt>aliases
-<dd>Comma separated list of table name aliases needed in
-in table joins.   (REQUIRED IF:) 'select' is not
-in the simple form of "<aliase>.<column_name>"
+<dd>Comma separated list of table aliases for all the columns involved in the _select_ directive.  (REQUIRED) - unles the _select_ directive is in the simplest form of &lt;alias&gt;.&lt;column_name&gt;
 
 ```
 Eq. - name  : product
