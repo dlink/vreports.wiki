@@ -28,6 +28,25 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
   aliases: o
 ```
 
+<dl>
+
+<dt>name
+<dd>see [[columns.yaml]]
+
+<dt>display
+<dd>see [[columns.yaml]]
+
+<dt>type
+<dd>Determine the type of filter.
+
+<dt>filter
+<dd>An SQL WHERE CLAUSE entry that used {value} as a place order for user input.
+
+<dt>aliases
+<dd>see [[columns.yaml]]
+
+</dl>
+
 ## See, Also
 
 * [[Documentation]]
