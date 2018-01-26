@@ -40,9 +40,11 @@ database:
 <dd>Default sort order.  Ex.: book_id:asc becomes "ORDER BY book_id asc" in the SQL generated
 
 <dt>database
-<dd>(optional) Database connection parameters.  The parameters are passed directly to [vlib](http://github.com/dlink/vlib) Db module. Db engines supported: MySQL, and MSSQL.  (case insensitive).  It is recommended to use an environment variable for the database password, so that you can check your yaml files into source control.</br>
+<dd>(optional) Database connection parameters.  The parameters are passed directly to _vlib_ Db module. Db engines supported: MySQL, and MSSQL.  (case insensitive).  It is recommended to use an environment variable for the database password, so that you can check your yaml files into source control.</br>
 
 If no database parameters are given VReports uses the database parameters defined by the config file pointed to by VCONF.   See [vlib](html://github.com/dlink/vlib) for more information about the VCONF environment variable.
+
+See: http://github.com/dlink/vlib
 
 </dl>
 
