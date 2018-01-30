@@ -1,3 +1,7 @@
+v2.01.00 - 1/26/2018
+
+- Allow db parameters to come from VCONF config file.  PARAMETER_FILES_DIR can override but no longer neccessary
+
 v2.00.02 - 1/24/2018
 
 - Fixed Row Count in Report Description, when Joins bring in one-to-many tables.
