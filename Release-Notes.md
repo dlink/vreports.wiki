@@ -1,3 +1,9 @@
+v2.02.00 - 2/19/2018
+
+- Added Left Navigation Menu, which Users can hide or show
+
+- Added Generic BasePage for creating customer reports that do not use the auto generated SQL from Customize Reports
+
 v2.01.00 - 1/26/2018
 
 - Allow db parameters to come from VCONF config file.  PARAMETER_FILES_DIR can override but no longer neccessary
