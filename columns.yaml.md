@@ -1,6 +1,6 @@
 ## Overview
 
-The columns.yaml configuration file determines what columns can are displayed by default, can be displayed, how they are displayed, and if they can be used in summaries (GROUP BY).
+The columns.yaml configuration file determines what columns are displayed by default, can be displayed, how they are displayed, and if they can be used in summaries (GROUP BY).
 
 **Simple Example:**
 
