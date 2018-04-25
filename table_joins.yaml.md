@@ -44,12 +44,19 @@ from
    left join variants v on oi.variant_id = v.id
    left join products p on v.product_id = p.i
 ```
+## Directives Defined
 
-Note 1/24/2018 - added new directive:
+<dl>
+<dt>clause</dt>
+<dd>SQL Join Clause (Required). This is the actual SQL join statement to be used in the final SQL</dd>
+
+<dt>require</dt>
+<dd>An alias.  Indicates that given alias's join statement must be included in the SQL as well.  See Advanced Example above.</dd>
 
 <dl>
 <dt>to_many
-<dd>true | false.  Declares table has adding many rows for each row in the base table.   This in determining the necessary join tables in the Count SQL - for determining the Row Count, and Report Paging
+<dd>true | false.  Indicate whether or not the join statement adds many to one rows the base table, or required tables.  This will determine whether or not the join statement is used in "Count SQL" or only in the "Main SQL" statement.  The "Count SQL" is used for Total Count, and Paging Mechanism.</dd>
+
 </dl>
 
 ## See, Also
