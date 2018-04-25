@@ -5,6 +5,7 @@ The table_joins.yaml configuration file defines all the SQL table joins.
 When an alias is used in SELECT, or GROUP BY clauses, defined in [[columns.yaml]], or in WHERE clauses, defined in [[controls.yaml]], vreports will use **table_joins.yaml** to determine how to join the underlying tables.
 
 **Simple example**
+
 In this example, the 'c' alias used for the 'customers' table, and the necessary join statement is defined.   Note: the 'o' alias in this example is defined in [[main.yaml]].
 ```
    c:
