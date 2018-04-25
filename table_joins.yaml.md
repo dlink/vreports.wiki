@@ -6,7 +6,7 @@ When an alias is used in SELECT, or GROUP BY clauses, defined in [[columns.yaml]
 
 **Simple example**
 
-In this example, the 'c' alias used for the 'customers' table, and the necessary join statement is defined.   Note: the 'o' alias in this example is defined in [[main.yaml]].
+In this example, the 'c' alias is used for the 'customers' table, and the necessary join statement is defined.   Note: the 'o' alias in this example is defined in [[main.yaml]].
 ```
    c:
       clause: join customers c on o.customer_id = c.id
@@ -19,6 +19,8 @@ from
 ```
 
 **Advanced Example:**
+
+In this example the aliases 'oi', 'v', and 'p' are associated with table joins.  The 'required' keyword is used to require additional joins.  When the 'p' alias is used in [[columns.yaml]], or in [[controls.yaml]], its join statement requires the 'v' alias's join statement, which in turn requires the 'oi' alias's join statement.   
 
 ```
    oi:
@@ -33,7 +35,6 @@ from
       require: v
       clause: left join products p on v.product_id = p.id
 ```
-In this example the aliases 'oi', 'v', and 'p' are associated with table joins.  The 'required' keyword is used to require additional joins.  In this example the 'p' alias's join statement requires the 'v' alias's join statement which in turn requires the 'oi' alias's join statement.   
 
 The resultant sql will look like this
 ```
