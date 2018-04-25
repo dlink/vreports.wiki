@@ -10,6 +10,13 @@ The table_joins.yaml configuration file defines all the SQL table joins.
 ```
 The table alias 'c' is defined to have an SQL join statement used in the FROM clause.   In this case the 'o' alias is the main table defined in main.yaml.
 
+The resultant SQL will be this:
+```
+from
+   orders o
+   join customers c on o.customer_id = c.id
+```
+
 **Advanced Example:**
 
 ```
