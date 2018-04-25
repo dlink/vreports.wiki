@@ -4,6 +4,8 @@ The table_joins.yaml configuration file defines all the SQL table joins.
 
 When an alias is used in SELECT, or GROUP BY clauses, defined in [[columns.yaml]], or in WHERE clauses, defined in [[controls.yaml]], vreports will use **table_joins.yaml** to determine how to join the underlying tables.
 
+VReports always generates two SQL statements.  The 'Main SQL' for the body of the report, and the 'Count SQL', used for reporting on Total Rows, and for the Paging mechanism.
+
 **Simple example**
 
 In this example, the 'c' alias is used for the 'customers' table, and the necessary join statement is defined.   Note: the 'o' alias in this example is defined in [[main.yaml]].
