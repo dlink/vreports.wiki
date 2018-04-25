@@ -1,5 +1,7 @@
 Example main.yaml file for a database of books.
 ```
+# Book Report - main.yaml
+
 report_title    : Books Report
 base_table      : books
 base_table_alias: b
@@ -8,7 +10,9 @@ debug_sql       : false
 display_num_rows: 100
 sort_by         : book_id:asc
 
-# Optional - override VCONF values
+# The following is option.  
+#   If used it overrides database values in environment variable VCONF
+
 database:
    engine: mysql
    host  : 108.100.11.18
