@@ -10,6 +10,7 @@ VReports always generates two SQL statements.  The 'Main SQL' for the body of th
 
 In this example, the 'c' alias is used for the 'customers' table, and the necessary join statement is defined.   Note: the 'o' alias in this example is defined in [[main.yaml]].
 ```
+table_joins:
    c:
       clause: join customers c on o.customer_id = c.id
 ```
@@ -25,6 +26,7 @@ from
 In this example the aliases 'oi', 'v', and 'p' are associated with table joins.  The 'required' keyword is used to require additional joins.  When the 'p' alias is used in [[columns.yaml]], or in [[controls.yaml]], its join statement requires the 'v' alias's join statement, which in turn requires the 'oi' alias's join statement.   
 
 ```
+table_joins:
    oi:
       clause: left join order_items oi on o.id = oi.order_id
       to_many: true
