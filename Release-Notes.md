@@ -1,3 +1,7 @@
+v2.02.01 - 2/28/2019
+
+- Customize Reports: Added support for multiple summarize-by fields
+
 v2.02.00 - 2/19/2018
 
 - Added Left Navigation Menu, which Users can hide or show
