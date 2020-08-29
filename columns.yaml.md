@@ -95,6 +95,7 @@ Eq. - name   : name
 
 <dt>link
 <dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
+
 ```
 Eq. - name   : b_book_name
      display: Bookserver Book Name
