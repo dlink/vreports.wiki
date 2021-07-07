@@ -1,3 +1,7 @@
+v3.00.00 - 7/07/2020
+
+- Python 3 migration.
+
 v2.02.01 - 2/28/2019
 
 - Customize Reports: Added support for multiple summarize-by fields
