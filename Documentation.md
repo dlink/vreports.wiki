@@ -1,5 +1,10 @@
 VReports provides a simple means of reporting on any Relational Database.
 
+It relies on:
+* [vlib](https://github.com/dlink/vlib), and
+* [vweb](https://github.com/dlink/vweb)
+
+
 Reports configured using the following four YAML configuration files
 
 * main.yaml
