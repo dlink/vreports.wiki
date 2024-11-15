@@ -1,3 +1,28 @@
+v3.01.00 - 7/08/2020 .. 11/15/2024
+
+- ReportBase:
+  - Allow override of PARAMETER_FILES_DIR
+  - Allow overriding of images names
+
+  - Apply class=vpercent on percent columns
+  - Display integer type fields with thousands comma
+  - Remove toEntity() for csv
+
+- ReportFilters:
+  - Multiple elements allowed indicator simplified to just (s)
+  - Deal with Nones in dropdown menus
+
+- ReportSummaries
+  - Sort dropdowns
+  - Upped number of Summaries from 4 to 10
+
+- ReportSqlBuilder:
+  - Introduced mssql flag for limit clause
+
+- General
+  - genColumnsYaml: PY3 and mssql support
+  - requirements: updated PyMySQL from 1.02 to 1.10
+
 v3.00.00 - 7/07/2020
 
 - Python 3 migration.
