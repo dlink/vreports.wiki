@@ -1,3 +1,7 @@
+v3.02.00 - 11/15/2024
+
+- Report SqlBuilder: Support for new aggregate_func2 directive
+
 v3.01.00 - 7/08/2020 .. 11/15/2024
 
 - ReportBase:
