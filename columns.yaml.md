@@ -93,6 +93,26 @@ Eq. - name   : name
  The aggregate_func is applied to the 'select' directives value.
  Defaults to Blank -- Which is disabled it.
 
+```
+Eq. - name   : units
+     select : s.units
+     type   : integer
+     aggregate_func: sum
+     default: true
+```
+
+<dt>aggregate_func2
+<dd>An alternative to aggregate_func. You do not simply apply an aggregate function, like sum(), to the select clause but specify exactly what the aggregate select clause should be. This gives you more control over complex queries.
+
+```
+Eq. - name   : weeks_supply
+     select : round(s.oh_units / s.units, 1)
+     aliases: s
+     type   : number
+     aggregate_func2: round(sum(s.oh_units) / sum(s.units), 1)
+     default: true
+```
+
 <dt>link
 <dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
 
