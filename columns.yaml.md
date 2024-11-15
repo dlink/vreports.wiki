@@ -145,7 +145,7 @@ Will produce the following link:
 It also automatically selecting the report_key column into the report.
 
 <dt>type
-<dd>date | time | datetime | integer | number | money | percent | string.
+<dd>date | time | datetime | id | integer | number | money | percent | string.
  Used for display formating.  Defaults to 'string'
 
 <dt>minor
