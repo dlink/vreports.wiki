@@ -148,6 +148,10 @@ It also automatically selecting the report_key column into the report.
 <dd>date | time | datetime | id | integer | number | money | percent | string.
  Used for display formating.  Defaults to 'string'
 
+
+<dt>class
+<dd>Add an HTML class attribute to the column
+
 <dt>minor
 <dd>true | false.  Indicate a minor data point, possibly for developer use only.  Minor fields are displayed to the user in a lighter color in the Column chooser.  Defaults to false
 
