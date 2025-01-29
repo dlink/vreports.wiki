@@ -37,7 +37,7 @@ In these examples the _aliases_ directive is needed, because it is not the first
 
     Unable to determine table alias from sql_code: '... specify an 'alias' value. Alias not Alphanumeric"
 
-The _type_ directive determines how the data will be displayed. Acceptable values are (date, time, datetime, integer, number, money, percent, string).  Default is string.  See blow.
+The _type_ directive determines how the data will be displayed. see _types_ below
 
 The _group_by_ directive means you can summarize by this column, and it will appear in the "Summarize By" Dropdown menu in 'Customize Report'.  Default = No.
 
@@ -145,8 +145,58 @@ Will produce the following link:
 It also automatically selecting the report_key column into the report.
 
 <dt>type
-<dd>date | time | datetime | id | integer | number | money | percent | string.
- Used for display formating.  Defaults to 'string'
+<dd><p>Determine how field is displayed. Options are:</p>
+
+<table>
+  <tr>
+    <th>type</th>
+    <th>example</th>
+    <th>notes</th>
+  </tr><tr>
+    <td>date</td>
+    <td>01/29/25</td>
+    <td>&nbsp;</td>
+  </tr>
+  </tr><tr>
+    <td>time</td>
+    <td>05:29 pm</td>
+    <td>&nbsp;</td>
+  </tr>
+  </tr><tr>
+    <td>datetime</td>
+    <td>01/29/2025 5:29pm</td>
+    <td>&nbsp;</td>
+  </tr>
+  </tr><tr>
+    <td>integer</td>
+    <td>388276</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>number</td>
+    <td>388276</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>money</td>
+    <td>53,541.00</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>dollars</td>
+    <td>$53,541.00</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>round_dollar</td>
+    <td>$53,541</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>percent</td>
+    <td>6.98%</td>
+    <td>right justified</td>
+  </tr><tr>
+    <td>string</td>
+    <td>Complete</td>
+    <td>(default)</td>
+  </tr>
+</table>
 
 
 <dt>class
