@@ -173,11 +173,11 @@ It also automatically selecting the report_key column into the report.
   </tr>
   </tr><tr>
     <td>integer</td>
-    <td style="text-align: right;">388276</td>
+    <td align="right">388276</td>
     <td>right justified</td>
   </tr><tr>
     <td>number</td>
-    <td>388276</td>
+    <td align="right">388276</td>
     <td>right justified</td>
   </tr><tr>
     <td>money</td>
@@ -185,15 +185,15 @@ It also automatically selecting the report_key column into the report.
     <td>right justified</td>
   </tr><tr>
     <td>dollars</td>
-    <td>$53,541.00</td>
+    <td align="right">$53,541.00</td>
     <td>right justified</td>
   </tr><tr>
     <td>round_dollar</td>
-    <td>$53,541</td>
+    <td align="right">$53,541</td>
     <td>right justified</td>
   </tr><tr>
     <td>percent</td>
-    <td>6.98%</td>
+    <td align="right">6.98%</td>
     <td>right justified</td>
   </tr>
 </table>
