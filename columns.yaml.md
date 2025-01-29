@@ -174,7 +174,7 @@ It also automatically selecting the report_key column into the report.
     <td align="right">388276</td>
   </tr><tr>
     <td>money</td>
-    <td style="text-align: right;">53,541.00</td>
+    <td align="right">53,541.00</td>
   </tr><tr>
     <td>dollars</td>
     <td align="right">$53,541.00</td>
