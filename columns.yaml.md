@@ -149,52 +149,41 @@ It also automatically selecting the report_key column into the report.
 
 <table>
   <tr>
-    <td>string</td>
-    <td>Complete</td>
-    <td>(default)</td>
-  </tr><tr>
     <th>type</th>
     <th>example</th>
-    <th>notes</th>
+  </tr><tr>
+    <td>string (default)</td>
+    <td>Complete</td>
   </tr><tr>
     <td>date</td>
     <td>01/29/25</td>
-    <td>&nbsp;</td>
   </tr>
   </tr><tr>
     <td>time</td>
     <td>05:29 pm</td>
-    <td>&nbsp;</td>
   </tr>
   </tr><tr>
     <td>datetime</td>
     <td>01/29/2025 5:29pm</td>
-    <td>&nbsp;</td>
   </tr>
   </tr><tr>
     <td>integer</td>
     <td align="right">388276</td>
-    <td>right justified</td>
   </tr><tr>
     <td>number</td>
     <td align="right">388276</td>
-    <td>right justified</td>
   </tr><tr>
     <td>money</td>
     <td style="text-align: right;">53,541.00</td>
-    <td>right justified</td>
   </tr><tr>
     <td>dollars</td>
     <td align="right">$53,541.00</td>
-    <td>right justified</td>
   </tr><tr>
     <td>round_dollar</td>
     <td align="right">$53,541</td>
-    <td>right justified</td>
   </tr><tr>
     <td>percent</td>
     <td align="right">6.98%</td>
-    <td>right justified</td>
   </tr>
 </table>
 
