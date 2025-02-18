@@ -190,18 +190,17 @@ It also automatically selecting the report_key column into the report.
   </tr><tr>
     <td>dollars</td>
     <td align="right">$53,541.00</td>
-    <td>asc</td>
+    <td>desc</td>
   </tr><tr>
     <td>round_dollar</td>
     <td align="right">$53,541</td>
-    <td>asc</td>
+    <td>desc</td>
   </tr><tr>
     <td>percent</td>
     <td align="right">6.98%</td>
     <td>desc</td>
   </tr>
 </table>
-
 <dt>class
 <dd>Add an HTML class attribute to the column
 
