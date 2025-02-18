@@ -151,45 +151,56 @@ It also automatically selecting the report_key column into the report.
   <tr>
     <th>type</th>
     <th>example</th>
+    <th>Default Sort Order</th>
   </tr><tr>
     <td>string (default)</td>
     <td>Complete</td>
+    <td>asc</td>
   </tr><tr>
     <td>date</td>
     <td>01/29/25</td>
+    <td>desc</td>
   </tr>
   </tr><tr>
     <td>time</td>
     <td>05:29 pm</td>
+    <td>desc</td>
   </tr>
   </tr><tr>
     <td>datetime</td>
     <td>01/29/2025 5:29pm</td>
+    <td>desc</td>
   </tr>
   </tr><tr>
     <td>id</td>
     <td align="right">388276</td>
+    <td>desc</td>
   </tr><tr>
     <td>integer</td>
     <td align="right">388,276</td>
+    <td>desc</td>
   </tr><tr>
     <td>number</td>
     <td align="right">388,276</td>
+    <td>desc</td>
   </tr><tr>
     <td>money</td>
     <td align="right">53,541.00</td>
+    <td>desc</td>
   </tr><tr>
     <td>dollars</td>
     <td align="right">$53,541.00</td>
+    <td>asc</td>
   </tr><tr>
     <td>round_dollar</td>
     <td align="right">$53,541</td>
+    <td>asc</td>
   </tr><tr>
     <td>percent</td>
     <td align="right">6.98%</td>
+    <td>desc</td>
   </tr>
 </table>
-
 
 <dt>class
 <dd>Add an HTML class attribute to the column
