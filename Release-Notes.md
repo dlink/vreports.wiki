@@ -1,4 +1,4 @@
-v3.03.00 - 4/20/2026
+v3.03.00 - 4/4/2026
 
 - Column Sort: Default desc on numbers
 - Percent Columns: change from 2 decimals to 1 decimal
