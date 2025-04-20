@@ -1,3 +1,14 @@
+v3.03.00 - 4/20/2026
+
+- Column Sort: Default desc on numbers
+- Percent Columns: change from 2 decimals to 1 decimal
+- ReportBase: support for additional_conf_file. Required for multi-tenant multi-db support
+- Reportbase: make all columns default to sort desc except type=string
+- Support for giving columns unique html class attributes
+- bug fix
+- column types: Added dollars, and round_dollars
+- default_images bug fis
+
 v3.02.00 - 11/15/2024
 
 - Report SqlBuilder: Support for new aggregate_func2 directive
