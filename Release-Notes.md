@@ -1,4 +1,10 @@
-v3.04.00 - 5/15/2026
+V3.05.00 - 5/18/2025
+
+- Show totals row on summaries
+- Main.yaml: New initial setting param: show_totals
+- Show Total css styling
+
+v3.04.00 - 5/15/2025
 
 - Customize Report: Added "Rows to Show" dropdown configurator
 - Requirements version updates
@@ -7,7 +13,7 @@ v3.04.00 - 5/15/2026
 - Bump PyMySQL to 1.1.1
 - Bump Flask version requirement
 
-v3.03.00 - 4/4/2026
+v3.03.00 - 4/4/2025
 
 - Column Sort: Default desc on numbers
 - Percent Columns: change from 2 decimals to 1 decimal
