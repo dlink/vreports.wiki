@@ -1,3 +1,12 @@
+v3.04.00 - 5/15/2026
+
+- Customize Report: Added "Rows to Show" dropdown configurator
+- Requirements version updates
+- Bump Jinga2 to 3.16
+- Bump gunicorn to 23.0.0, werkzeug to 3.0.6
+- Bump PyMySQL to 1.1.1
+- Bump Flask version requirement
+
 v3.03.00 - 4/4/2026
 
 - Column Sort: Default desc on numbers
