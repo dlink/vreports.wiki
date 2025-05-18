@@ -8,6 +8,7 @@ base_table_alias: b
 debug_cgi       : false
 debug_sql       : false
 display_num_rows: 100
+show_totals     : false
 sort_by         : book_id:asc
 
 # The following is option.  
@@ -39,6 +40,9 @@ database:
 
 <dt>display_num_rows
 <dd>Number of rows to display in report.  Paging is used to see more rows
+
+<dt>show_totals
+<dd>Display the "totals row" on reports with summarize_bys by default
 
 <dt>sort_id
 <dd>Default sort order.  Ex.: book_id:asc becomes "ORDER BY book_id asc" in the SQL generated
