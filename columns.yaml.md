@@ -113,6 +113,9 @@ Eq. - name   : weeks_supply
      default: true
 ```
 
+<dt>no_summary_totals
+<dd>When summary totals are turned on - to not show totals for this column.
+
 <dt>link
 <dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
 
