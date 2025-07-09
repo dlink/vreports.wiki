@@ -116,6 +116,14 @@ Eq. - name   : weeks_supply
 <dt>no_summary_totals
 <dd>When summary totals are turned on - to not show totals for this column.
 
+```
+Eq. - name   : mtd
+     select : s.mtd
+     type   : integer
+     aggregate_func: sum
+     no_summary_totals: true
+```
+
 <dt>link
 <dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
 
