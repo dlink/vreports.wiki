@@ -1,3 +1,11 @@
+V3.06.00 - 9/8/205
+
+- Implementing multiple select menus
+- Allow override Report Name with URL params
+- Csv download: filename is now report_short_description
+- Customize Report: added report title as header
+- Report SQL Builder: support for no_summary_totals
+
 V3.05.00 - 5/18/2025
 
 - Show totals row on summaries
