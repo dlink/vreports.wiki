@@ -1,3 +1,7 @@
+V3.07.00 - 9/11/2025
+
+- Multiple Column Sort Support
+
 V3.06.00 - 9/8/205
 
 - Implementing multiple select menus
