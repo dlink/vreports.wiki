@@ -90,6 +90,9 @@ See above for more examples.
 <dt>filter
 <dd>An SQL WHERE CLAUSE entry that used {value} as a place order for user input.
 
+<dt>multi_week_trigger
+<dd>Positive integer <id>. This allows you to turn off summary row values for columns with no_summary_if: <id> if this filter has more than one value. It is only applicable for multi_value filters. See Example ablve. 
+
 <dt>aliases
 <dd>see [[columns.yaml]]
 
