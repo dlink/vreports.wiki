@@ -92,9 +92,11 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
 <dd>see [[columns.yaml]]
 
 <dt>type
-<dd>string | date | multiple | checkbox | menu | no_op. Determine the type of filter. Default is string.  
+<dd>string | date | multiple | checkbox | { menu | multi_value} | no_op. Determine the type of filter. Default is string.  
 
 Multiple allows entry of multiple comma separated values.  Eq.: "0320MR,0320WR,0117MR" as a single input.  It will get converted into an SQL IN CLAUSE
+
+multi_value is the same as menu, but allows user to select more than one value
 
 See above for more examples.
 
