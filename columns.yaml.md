@@ -124,6 +124,19 @@ Eq. - name   : mtd
      no_summary_totals: true
 ```
 
+<dt>no_summary_if
+<dd>Positive integer \id\.  Turns off summary value in summary totals row if \id\ corresponds to a mult_value_trigger: \id\ in [[Controls.yaml]] and that filter has more than one value
+
+```
+Eq. - name   : oh_units
+      display: OH Units
+      select : s.oh_units
+      type   : integer
+      aggregate_func: sum
+      no_summary_if: 1
+      default: true
+```
+
 <dt>link
 <dd>Turn value in to a hyperlink.  Uses python's %s variable substitution.
 
