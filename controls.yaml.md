@@ -67,6 +67,20 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
   aliases: o
   default: 6
 
+# multi_value_trigger example
+
+- name  : retail_week
+  type  : multi_menu
+  menu  :
+    0:
+    202401: 2024-01
+    202402: 2024-02
+      ...
+    202651: 2026-51
+    202652: 2026-52
+  filter: sd.year_wk in {value}
+  multi_value_trigger: 1
+  aliases: sd
 ```
 
 <dl>
@@ -91,7 +105,7 @@ See above for more examples.
 <dd>An SQL WHERE CLAUSE entry that used {value} as a place order for user input.
 
 <dt>multi_week_trigger
-<dd>Positive integer \id\. Turns off summary row values for columns with no_summary_if: \id\ if this filter has more than one value. It is only applicable for multi_value filters. See Example above. 
+<dd>Positive integer \id\. Turns off summary row values for columns with no_summary_if: \id\ if this filter has more than one value. It is only applicable for multi_value filters. See Example above, and in [[columns.yaml]]
 
 <dt>aliases
 <dd>see [[columns.yaml]]
