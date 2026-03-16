@@ -67,7 +67,7 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
   aliases: o
   default: 6
 
-# multi_value_trigger example
+# no_sum_multi_value_trigger example
 
 - name  : retail_week
   type  : multi_menu
@@ -79,7 +79,7 @@ Each control parameter that is given a value creates an SQL WHERE CLAUSE entry
     202651: 2026-51
     202652: 2026-52
   filter: sd.year_wk in {value}
-  multi_value_trigger: 1
+  no_sum_multi_value_trigger: 1
   aliases: sd
 ```
 
