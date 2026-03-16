@@ -107,7 +107,7 @@ See above for more examples.
 <dd>An SQL WHERE CLAUSE entry that used {value} as a place order for user input.
 
 <dt>no_sum_trigger
-<dd>Positive integer \id\. Turns off summary row values for columns with no_summary_if: \id\ if this filter has a value. It is only applicable for multi_value filters.
+<dd>Positive integer \id\. Turns off summary row values for columns with no_summary_if: \id\ if this filter has a value.
 
 <dt>no_sum_multi_week_trigger
 <dd>Positive integer \id\. Turns off summary row values for columns with no_summary_if: \id\ if this filter has more than one value. It is only applicable for multi_value filters. See Example above, and in [[columns.yaml]]
