@@ -148,6 +148,16 @@ Eq. - name   : b_book_name
      link   : http://bookreports.mysite.com/bookdetails.py?book=%s
 ```
 
+If additional_conf_file is passed into the ReportBase constructor then its parameters can be used in links as well
+```
+   - name   : handle
+     select : p.handle
+     type   : string
+     link   : https://{shopify.site_url}/products/%s
+     default: true
+```
+
+
 <dt>report_link, and report_key
 <dd>Allows linking into other reports:
 
