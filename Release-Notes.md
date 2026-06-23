@@ -1,3 +1,22 @@
+V3.08.00 - 6/02/2026
+
+- Bumps [werkzeug](https://github.com/pallets/werkzeug) from 3.0.6 to 3.1.5.
+- Controls inits: fix for strings
+- Controls inits: fix for datetime
+- .gitignore: added tmp
+- JS: show loading indicator when sort columns
+- JS: Support get vs post form_method, as well as reset_page_num
+- ReportBase: better handling of report_name, and base_table_name
+- ReportBase: Support for expandParams in column link attributes
+- report_short_desc: added some truncation
+- Report SQL Builder: no_sum_trigger, and no_summ_multi_value_trigger changes
+- Report SQL Builder: support for force_index
+- Report SQL Builder: support for multi_value_triggers and no_summary_if
+- Report SQL Builder: support for mysql8 no double quotes
+- Reset page_num on submit
+- show_summary_totals: now defaults off. turn on via URL in customize report
+- Vreports.js: adding support for multi-select, and excel-like conditional formating
+
 V3.07.00 - 9/11/2025
 
 - Multiple Column Sort Support
