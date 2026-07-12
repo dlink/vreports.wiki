@@ -1,3 +1,7 @@
+V3.09.00 - 6/22/2026
+
+- Support for control type: tree and multi_tree menu rendering
+
 V3.08.00 - 6/02/2026
 
 - Bumps [werkzeug](https://github.com/pallets/werkzeug) from 3.0.6 to 3.1.5.
