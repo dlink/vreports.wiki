@@ -1,3 +1,7 @@
+V3.10.00 - 9/10/2026
+
+- Columns: New type: link_select
+
 V3.09.01 - 8/26/2026
 
 - Reconfiguring gunicorn setup
