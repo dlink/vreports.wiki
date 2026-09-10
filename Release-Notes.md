@@ -1,3 +1,12 @@
+V3.09.01 - 8/26/2026
+
+- Reconfiguring gunicorn setup
+- Report Base: prevent dup report titles when the report_title and base_table name are the same. Orders [orders] --> Orders
+- Requirements: Flask bump
+- Requirements: updated
+- Rework for updated nginx, and gunicorn configs
+- yaml updates
+
 V3.09.00 - 6/22/2026
 
 - Support for control type: tree and multi_tree menu rendering
