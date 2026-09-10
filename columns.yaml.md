@@ -157,6 +157,21 @@ If additional_conf_file is passed into the ReportBase constructor then its param
      default: true
 ```
 
+<dt>link_select
+<dd>A SQL expression that returns the complete hyperlink for the current row.
+The value is selected internally and is not displayed as a separate report
+column. Use _aliases_ for every table referenced by the expression.
+
+```
+Eq. - name       : product_id
+     select     : p.id
+     aliases    : p,s
+     link_select: concat(s.admin_url, '/manage/products/edit/', p.id)
+```
+
+Unlike _link_, which formats a configured URL using the displayed value,
+_link_select_ can generate a different URL for each row.
+
 
 <dt>report_link, and report_key
 <dd>Allows linking into other reports:
